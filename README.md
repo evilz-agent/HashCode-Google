@@ -1,8 +1,30 @@
 <img src="https://www.google.fr/images/branding/googlelogo/2x/googlelogo_color_120x44dp.png" alt="Google Logo" height="80">
 <img height="80" src="https://hashcode.withgoogle.com/resources/logo/hashcode_hero.png" alt="Hash Code logo">
 
+# Google Hash Code Challenge Archive
+
 >Hash Code is a team programming competition organized by Google for students and industry professionals across Europe, the Middle East and Africa. You pick your team and programming language, we pick a Google engineering problem for you to solve.
 The competition takes place over two rounds:
+
+## 🚀 Interactive CLI Tool
+
+This repository now includes a .NET 9.0 CLI application to explore and run Hash Code challenges!
+
+### Quick Start
+
+```bash
+cd src/HashCodeCli
+dotnet run
+```
+
+### Features
+- Browse all challenges by year
+- View full problem descriptions
+- Read solution explanations
+- Run solutions on challenge input files
+- Beautiful interactive terminal UI
+
+See [CLI README](src/HashCodeCli/README.md) for more details.
 
 ## Online Qualification Round
 
